@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Tide of Gold — 黑潮夺金</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; background: #241d16; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; min-height: 100vh;
+    font-family: Georgia, serif; }
+  canvas { border: 4px solid #8a7648; box-shadow: 0 0 40px rgba(0,0,0,.6);
+    max-width: 96vw; max-height: 92vh; background: #e9d6a4; }
+  p { color: #d9c9a0; font-size: 14px; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1440" height="900"></canvas>
+<p>W/S sail &nbsp;·&nbsp; A/D helm &nbsp;·&nbsp; Space fire &nbsp;·&nbsp; Q/E broadside &nbsp;·&nbsp; R rum &nbsp;·&nbsp; click the sea to steer</p>
+<script src="src/settings.js"></script>
+<script src="src/sea.js"></script>
+<script src="src/ships.js"></script>
+<script src="src/cannons.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
